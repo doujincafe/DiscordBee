@@ -1,33 +1,33 @@
 namespace MusicBeePlugin.UI
 {
-  partial class SettingsWindow
-  {
-    /// <summary>
-    /// Required designer variable.
-    /// </summary>
-    private System.ComponentModel.IContainer components = null;
-
-    /// <summary>
-    /// Clean up any resources being used.
-    /// </summary>
-    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-    protected override void Dispose(bool disposing)
+    partial class SettingsWindow
     {
-      if (disposing && (components != null))
-      {
-        components.Dispose();
-      }
-      base.Dispose(disposing);
-    }
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
 
-    #region Windows Form Designer generated code
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
 
-    /// <summary>
-    /// Required method for Designer support - do not modify
-    /// the contents of this method with the code editor.
-    /// </summary>
-    private void InitializeComponent()
-    {
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
             this.textBoxSmallImage = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
             this.textBoxTrackCnt = new System.Windows.Forms.TextBox();
@@ -68,129 +68,304 @@ namespace MusicBeePlugin.UI
             this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
             this.SuspendLayout();
-            // 
+            //
             // textBoxSmallImage
-            // 
-            this.textBoxSmallImage.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxSmallImage.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxSmallImage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxSmallImage.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxSmallImage.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxSmallImage.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxSmallImage.Location = new System.Drawing.Point(12, 71);
             this.textBoxSmallImage.Name = "textBoxSmallImage";
             this.textBoxSmallImage.Size = new System.Drawing.Size(90, 25);
             this.textBoxSmallImage.TabIndex = 9;
             this.textBoxSmallImage.Text = "Small Image Text";
-            // 
+            //
             // label4
-            // 
-            this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            //
+            this.label4.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        System.Windows.Forms.AnchorStyles.Top
+                        | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            this.label4.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.label4.Location = new System.Drawing.Point(492, 66);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(13, 17);
             this.label4.TabIndex = 8;
             this.label4.Text = ")";
-            // 
+            //
             // textBoxTrackCnt
-            // 
-            this.textBoxTrackCnt.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBoxTrackCnt.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxTrackCnt.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxTrackCnt.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxTrackCnt.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        System.Windows.Forms.AnchorStyles.Top
+                        | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.textBoxTrackCnt.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxTrackCnt.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxTrackCnt.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxTrackCnt.Location = new System.Drawing.Point(414, 63);
             this.textBoxTrackCnt.Name = "textBoxTrackCnt";
             this.textBoxTrackCnt.Size = new System.Drawing.Size(74, 25);
             this.textBoxTrackCnt.TabIndex = 7;
             this.textBoxTrackCnt.Text = "PartyMax";
-            // 
+            //
             // label3
-            // 
-            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            //
+            this.label3.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        System.Windows.Forms.AnchorStyles.Top
+                        | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            this.label3.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.label3.Location = new System.Drawing.Point(388, 66);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(20, 17);
             this.label3.TabIndex = 6;
             this.label3.Text = "of";
-            // 
+            //
             // textBoxTrackNo
-            // 
-            this.textBoxTrackNo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBoxTrackNo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxTrackNo.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxTrackNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxTrackNo.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        System.Windows.Forms.AnchorStyles.Top
+                        | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.textBoxTrackNo.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxTrackNo.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxTrackNo.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxTrackNo.Location = new System.Drawing.Point(310, 63);
             this.textBoxTrackNo.Name = "textBoxTrackNo";
             this.textBoxTrackNo.Size = new System.Drawing.Size(74, 25);
             this.textBoxTrackNo.TabIndex = 5;
             this.textBoxTrackNo.Text = "PartyNo";
-            // 
+            //
             // label2
-            // 
-            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            //
+            this.label2.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        System.Windows.Forms.AnchorStyles.Top
+                        | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            this.label2.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.label2.Location = new System.Drawing.Point(291, 66);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(13, 17);
             this.label2.TabIndex = 4;
             this.label2.Text = "(";
-            // 
+            //
             // textBoxState
-            // 
-            this.textBoxState.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBoxState.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxState.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxState.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        (
+                            System.Windows.Forms.AnchorStyles.Top
+                            | System.Windows.Forms.AnchorStyles.Left
+                        ) | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.textBoxState.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxState.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxState.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxState.Location = new System.Drawing.Point(108, 63);
             this.textBoxState.Name = "textBoxState";
             this.textBoxState.Size = new System.Drawing.Size(177, 25);
             this.textBoxState.TabIndex = 3;
             this.textBoxState.Text = "Presence state";
-            // 
+            //
             // textBoxDetails
-            // 
-            this.textBoxDetails.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.textBoxDetails.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxDetails.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxDetails.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxDetails.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        (
+                            System.Windows.Forms.AnchorStyles.Top
+                            | System.Windows.Forms.AnchorStyles.Left
+                        ) | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.textBoxDetails.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxDetails.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxDetails.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxDetails.Location = new System.Drawing.Point(108, 32);
             this.textBoxDetails.Name = "textBoxDetails";
             this.textBoxDetails.Size = new System.Drawing.Size(276, 25);
             this.textBoxDetails.TabIndex = 2;
             this.textBoxDetails.Text = "Presence details";
-            // 
+            //
             // label1
-            // 
+            //
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            this.label1.Font = new System.Drawing.Font(
+                "Arial",
+                12F,
+                System.Drawing.FontStyle.Bold,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.label1.Location = new System.Drawing.Point(108, 10);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(84, 19);
             this.label1.TabIndex = 1;
             this.label1.Text = "MusicBee";
-            // 
+            //
             // textBoxLargeImage
-            // 
-            this.textBoxLargeImage.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.textBoxLargeImage.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBoxLargeImage.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.textBoxLargeImage.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.textBoxLargeImage.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.textBoxLargeImage.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.textBoxLargeImage.Location = new System.Drawing.Point(12, 9);
             this.textBoxLargeImage.Multiline = true;
             this.textBoxLargeImage.Name = "textBoxLargeImage";
             this.textBoxLargeImage.Size = new System.Drawing.Size(90, 60);
             this.textBoxLargeImage.TabIndex = 0;
             this.textBoxLargeImage.Text = "Large Image Text";
-            // 
+            //
             // checkBoxTextOnly
-            // 
+            //
             this.checkBoxTextOnly.AutoSize = true;
             this.checkBoxTextOnly.ForeColor = System.Drawing.Color.Black;
             this.checkBoxTextOnly.Location = new System.Drawing.Point(266, 145);
@@ -201,9 +376,9 @@ namespace MusicBeePlugin.UI
             this.checkBoxTextOnly.TabIndex = 7;
             this.checkBoxTextOnly.Text = "Remove images from presence";
             this.checkBoxTextOnly.UseVisualStyleBackColor = true;
-            // 
+            //
             // checkBoxPresenceUpdate
-            // 
+            //
             this.checkBoxPresenceUpdate.AutoSize = true;
             this.checkBoxPresenceUpdate.ForeColor = System.Drawing.Color.Black;
             this.checkBoxPresenceUpdate.Location = new System.Drawing.Point(266, 95);
@@ -214,30 +389,46 @@ namespace MusicBeePlugin.UI
             this.checkBoxPresenceUpdate.TabIndex = 5;
             this.checkBoxPresenceUpdate.Text = "Show presence when no music is playing";
             this.checkBoxPresenceUpdate.UseVisualStyleBackColor = true;
-            // 
+            //
             // textBoxSeparator
-            // 
-            this.textBoxSeparator.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            //
+            this.textBoxSeparator.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.textBoxSeparator.Location = new System.Drawing.Point(153, 3);
             this.textBoxSeparator.Name = "textBoxSeparator";
             this.textBoxSeparator.Size = new System.Drawing.Size(337, 25);
             this.textBoxSeparator.TabIndex = 4;
-            // 
+            //
             // label5
-            // 
+            //
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Font = new System.Drawing.Font(
+                "Microsoft Sans Serif",
+                9F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.label5.ForeColor = System.Drawing.Color.Black;
             this.label5.Location = new System.Drawing.Point(14, 7);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(70, 15);
             this.label5.TabIndex = 0;
             this.label5.Text = "Separators:";
-            // 
+            //
             // buttonRestoreDefaults
-            // 
+            //
             this.buttonRestoreDefaults.AutoSize = true;
-            this.buttonRestoreDefaults.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.buttonRestoreDefaults.AutoSizeMode = System
+                .Windows
+                .Forms
+                .AutoSizeMode
+                .GrowAndShrink;
             this.buttonRestoreDefaults.Dock = System.Windows.Forms.DockStyle.Right;
             this.buttonRestoreDefaults.Location = new System.Drawing.Point(316, 0);
             this.buttonRestoreDefaults.Margin = new System.Windows.Forms.Padding(10);
@@ -247,10 +438,12 @@ namespace MusicBeePlugin.UI
             this.buttonRestoreDefaults.TabIndex = 2;
             this.buttonRestoreDefaults.Text = "Restore Defaults";
             this.buttonRestoreDefaults.UseVisualStyleBackColor = true;
-            this.buttonRestoreDefaults.Click += new System.EventHandler(this.buttonRestoreDefaults_Click);
-            // 
+            this.buttonRestoreDefaults.Click += new System.EventHandler(
+                this.buttonRestoreDefaults_Click
+            );
+            //
             // buttonSaveClose
-            // 
+            //
             this.buttonSaveClose.AutoSize = true;
             this.buttonSaveClose.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.buttonSaveClose.Dock = System.Windows.Forms.DockStyle.Right;
@@ -263,9 +456,9 @@ namespace MusicBeePlugin.UI
             this.buttonSaveClose.Text = "Save and Close";
             this.buttonSaveClose.UseVisualStyleBackColor = true;
             this.buttonSaveClose.Click += new System.EventHandler(this.buttonSaveClose_Click);
-            // 
+            //
             // buttonPlaceholders
-            // 
+            //
             this.buttonPlaceholders.AutoSize = true;
             this.buttonPlaceholders.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.buttonPlaceholders.Dock = System.Windows.Forms.DockStyle.Left;
@@ -278,9 +471,9 @@ namespace MusicBeePlugin.UI
             this.buttonPlaceholders.Text = "Placeholders";
             this.buttonPlaceholders.UseVisualStyleBackColor = true;
             this.buttonPlaceholders.Click += new System.EventHandler(this.buttonPlaceholders_Click);
-            // 
+            //
             // panel2
-            // 
+            //
             this.panel2.AutoSize = true;
             this.panel2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.panel2.BackColor = System.Drawing.Color.Transparent;
@@ -302,32 +495,50 @@ namespace MusicBeePlugin.UI
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(524, 174);
             this.panel2.TabIndex = 1;
-            // 
+            //
             // labelImgurClientId
-            // 
+            //
             this.labelImgurClientId.AutoSize = true;
-            this.labelImgurClientId.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelImgurClientId.Font = new System.Drawing.Font(
+                "Microsoft Sans Serif",
+                9F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.labelImgurClientId.ForeColor = System.Drawing.Color.Black;
             this.labelImgurClientId.Location = new System.Drawing.Point(14, 65);
             this.labelImgurClientId.Name = "labelImgurClientId";
             this.labelImgurClientId.Size = new System.Drawing.Size(136, 15);
             this.labelImgurClientId.TabIndex = 19;
             this.labelImgurClientId.Text = "FreeImageHost API Key";
-            // 
+            //
             // textBoxImgurClientId
-            // 
-            this.textBoxImgurClientId.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            //
+            this.textBoxImgurClientId.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.textBoxImgurClientId.Location = new System.Drawing.Point(153, 61);
             this.textBoxImgurClientId.Name = "textBoxImgurClientId";
             this.textBoxImgurClientId.Size = new System.Drawing.Size(337, 25);
             this.textBoxImgurClientId.TabIndex = 20;
-            this.textBoxImgurClientId.TextChanged += new System.EventHandler(this.textBoxImgurClientId_TextChanged);
-            // 
+            this.textBoxImgurClientId.TextChanged += new System.EventHandler(
+                this.textBoxImgurClientId_TextChanged
+            );
+            //
             // checkBoxShowOnlyNonPlayingState
-            // 
+            //
             this.checkBoxShowOnlyNonPlayingState.AutoSize = true;
             this.checkBoxShowOnlyNonPlayingState.Checked = true;
-            this.checkBoxShowOnlyNonPlayingState.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.checkBoxShowOnlyNonPlayingState.CheckState = System
+                .Windows
+                .Forms
+                .CheckState
+                .Checked;
             this.checkBoxShowOnlyNonPlayingState.ForeColor = System.Drawing.Color.Black;
             this.checkBoxShowOnlyNonPlayingState.Location = new System.Drawing.Point(17, 145);
             this.checkBoxShowOnlyNonPlayingState.Margin = new System.Windows.Forms.Padding(4);
@@ -337,9 +548,9 @@ namespace MusicBeePlugin.UI
             this.checkBoxShowOnlyNonPlayingState.TabIndex = 13;
             this.checkBoxShowOnlyNonPlayingState.Text = "Don\'t show playing state when playing";
             this.checkBoxShowOnlyNonPlayingState.UseVisualStyleBackColor = true;
-            // 
+            //
             // checkBoxShowPlayState
-            // 
+            //
             this.checkBoxShowPlayState.AutoSize = true;
             this.checkBoxShowPlayState.Checked = true;
             this.checkBoxShowPlayState.CheckState = System.Windows.Forms.CheckState.Checked;
@@ -352,9 +563,9 @@ namespace MusicBeePlugin.UI
             this.checkBoxShowPlayState.TabIndex = 12;
             this.checkBoxShowPlayState.Text = "Show playing state on album cover";
             this.checkBoxShowPlayState.UseVisualStyleBackColor = true;
-            // 
+            //
             // checkBoxShowTime
-            // 
+            //
             this.checkBoxShowTime.AutoSize = true;
             this.checkBoxShowTime.Checked = true;
             this.checkBoxShowTime.CheckState = System.Windows.Forms.CheckState.Checked;
@@ -367,9 +578,9 @@ namespace MusicBeePlugin.UI
             this.checkBoxShowTime.TabIndex = 11;
             this.checkBoxShowTime.Text = "Show time";
             this.checkBoxShowTime.UseVisualStyleBackColor = true;
-            // 
+            //
             // checkBoxArtworkUpload
-            // 
+            //
             this.checkBoxArtworkUpload.AutoSize = true;
             this.checkBoxArtworkUpload.BackColor = System.Drawing.Color.Transparent;
             this.checkBoxArtworkUpload.ForeColor = System.Drawing.Color.Black;
@@ -381,30 +592,46 @@ namespace MusicBeePlugin.UI
             this.checkBoxArtworkUpload.TabIndex = 10;
             this.checkBoxArtworkUpload.Text = "Upload album covers";
             this.checkBoxArtworkUpload.UseVisualStyleBackColor = false;
-            this.checkBoxArtworkUpload.CheckedChanged += new System.EventHandler(this.checkBoxArtworkUpload_CheckedChanged);
-            // 
+            this.checkBoxArtworkUpload.CheckedChanged += new System.EventHandler(
+                this.checkBoxArtworkUpload_CheckedChanged
+            );
+            //
             // labelDiscordAppId
-            // 
+            //
             this.labelDiscordAppId.AutoSize = true;
-            this.labelDiscordAppId.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelDiscordAppId.Font = new System.Drawing.Font(
+                "Microsoft Sans Serif",
+                9F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.labelDiscordAppId.ForeColor = System.Drawing.Color.Black;
             this.labelDiscordAppId.Location = new System.Drawing.Point(14, 35);
             this.labelDiscordAppId.Name = "labelDiscordAppId";
             this.labelDiscordAppId.Size = new System.Drawing.Size(91, 15);
             this.labelDiscordAppId.TabIndex = 8;
             this.labelDiscordAppId.Text = "Discord App ID:";
-            // 
+            //
             // textBoxDiscordAppId
-            // 
-            this.textBoxDiscordAppId.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            //
+            this.textBoxDiscordAppId.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.textBoxDiscordAppId.Location = new System.Drawing.Point(153, 31);
             this.textBoxDiscordAppId.Name = "textBoxDiscordAppId";
             this.textBoxDiscordAppId.Size = new System.Drawing.Size(337, 25);
             this.textBoxDiscordAppId.TabIndex = 9;
-            this.textBoxDiscordAppId.TextChanged += new System.EventHandler(this.textBoxDiscordAppId_TextChanged);
-            // 
+            this.textBoxDiscordAppId.TextChanged += new System.EventHandler(
+                this.textBoxDiscordAppId_TextChanged
+            );
+            //
             // panel3
-            // 
+            //
             this.panel3.AutoScroll = true;
             this.panel3.AutoSize = true;
             this.panel3.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
@@ -418,11 +645,15 @@ namespace MusicBeePlugin.UI
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(524, 30);
             this.panel3.TabIndex = 2;
-            // 
+            //
             // panel4
-            // 
+            //
             this.panel4.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
             this.panel4.Controls.Add(this.customButtonEnable2);
             this.panel4.Controls.Add(this.customButtonEnable);
             this.panel4.Controls.Add(this.customButtonUrl2);
@@ -446,94 +677,180 @@ namespace MusicBeePlugin.UI
             this.panel4.Name = "panel4";
             this.panel4.Size = new System.Drawing.Size(524, 187);
             this.panel4.TabIndex = 1;
-            // 
+            //
             // customButtonEnable2
-            // 
+            //
             this.customButtonEnable2.AutoSize = true;
             this.customButtonEnable2.Location = new System.Drawing.Point(499, 153);
             this.customButtonEnable2.Name = "customButtonEnable2";
             this.customButtonEnable2.Size = new System.Drawing.Size(15, 14);
             this.customButtonEnable2.TabIndex = 24;
             this.customButtonEnable2.UseVisualStyleBackColor = true;
-            // 
+            //
             // customButtonEnable
-            // 
+            //
             this.customButtonEnable.AutoSize = true;
             this.customButtonEnable.Location = new System.Drawing.Point(499, 122);
             this.customButtonEnable.Name = "customButtonEnable";
             this.customButtonEnable.Size = new System.Drawing.Size(15, 14);
             this.customButtonEnable.TabIndex = 23;
             this.customButtonEnable.UseVisualStyleBackColor = true;
-            // 
+            //
             // customButtonUrl2
-            // 
-            this.customButtonUrl2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.customButtonUrl2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.customButtonUrl2.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.customButtonUrl2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.customButtonUrl2.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        (
+                            System.Windows.Forms.AnchorStyles.Top
+                            | System.Windows.Forms.AnchorStyles.Left
+                        ) | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.customButtonUrl2.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.customButtonUrl2.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.customButtonUrl2.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.customButtonUrl2.Location = new System.Drawing.Point(198, 148);
             this.customButtonUrl2.Name = "customButtonUrl2";
             this.customButtonUrl2.Size = new System.Drawing.Size(290, 25);
             this.customButtonUrl2.TabIndex = 22;
-            // 
+            //
             // customButtonLabel2
-            // 
-            this.customButtonLabel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.customButtonLabel2.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.customButtonLabel2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.customButtonLabel2.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.customButtonLabel2.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.customButtonLabel2.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.customButtonLabel2.Location = new System.Drawing.Point(12, 148);
             this.customButtonLabel2.Name = "customButtonLabel2";
             this.customButtonLabel2.Size = new System.Drawing.Size(177, 25);
             this.customButtonLabel2.TabIndex = 21;
-            // 
+            //
             // label9
-            // 
+            //
             this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Font = new System.Drawing.Font(
+                "Microsoft Sans Serif",
+                9F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.label9.ForeColor = System.Drawing.Color.White;
             this.label9.Location = new System.Drawing.Point(198, 99);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(235, 15);
             this.label9.TabIndex = 19;
             this.label9.Text = "Custom Button Url (Supports Placeholder)";
-            // 
+            //
             // customButtonUrl
-            // 
-            this.customButtonUrl.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.customButtonUrl.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.customButtonUrl.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.customButtonUrl.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.customButtonUrl.Anchor = (
+                (System.Windows.Forms.AnchorStyles)(
+                    (
+                        (
+                            System.Windows.Forms.AnchorStyles.Top
+                            | System.Windows.Forms.AnchorStyles.Left
+                        ) | System.Windows.Forms.AnchorStyles.Right
+                    )
+                )
+            );
+            this.customButtonUrl.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.customButtonUrl.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.customButtonUrl.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.customButtonUrl.Location = new System.Drawing.Point(198, 117);
             this.customButtonUrl.Name = "customButtonUrl";
             this.customButtonUrl.Size = new System.Drawing.Size(290, 25);
             this.customButtonUrl.TabIndex = 20;
-            this.customButtonUrl.TextChanged += new System.EventHandler(this.customButtonUrl_TextChanged);
-            // 
+            this.customButtonUrl.TextChanged += new System.EventHandler(
+                this.customButtonUrl_TextChanged
+            );
+            //
             // label8
-            // 
+            //
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Font = new System.Drawing.Font(
+                "Microsoft Sans Serif",
+                9F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
             this.label8.ForeColor = System.Drawing.Color.White;
             this.label8.Location = new System.Drawing.Point(9, 99);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(124, 15);
             this.label8.TabIndex = 19;
             this.label8.Text = "Custom Button Label:";
-            // 
+            //
             // customButtonLabel
-            // 
-            this.customButtonLabel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(114)))), ((int)(((byte)(137)))), ((int)(((byte)(218)))));
-            this.customButtonLabel.Font = new System.Drawing.Font("Arial", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.customButtonLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(230)))), ((int)(((byte)(246)))));
+            //
+            this.customButtonLabel.BackColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(114)))),
+                ((int)(((byte)(137)))),
+                ((int)(((byte)(218))))
+            );
+            this.customButtonLabel.Font = new System.Drawing.Font(
+                "Arial",
+                11.25F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(0))
+            );
+            this.customButtonLabel.ForeColor = System.Drawing.Color.FromArgb(
+                ((int)(((byte)(226)))),
+                ((int)(((byte)(230)))),
+                ((int)(((byte)(246))))
+            );
             this.customButtonLabel.Location = new System.Drawing.Point(12, 117);
             this.customButtonLabel.Name = "customButtonLabel";
             this.customButtonLabel.Size = new System.Drawing.Size(177, 25);
             this.customButtonLabel.TabIndex = 10;
-            // 
+            //
             // SettingsWindow
-            // 
+            //
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
@@ -554,46 +871,45 @@ namespace MusicBeePlugin.UI
             this.panel4.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
+        }
 
-    }
+        private System.Windows.Forms.TextBox customButtonUrl;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.TextBox customButtonLabel;
 
-    private System.Windows.Forms.TextBox customButtonUrl;
-    private System.Windows.Forms.Label label9;
-    private System.Windows.Forms.Label label8;
-    private System.Windows.Forms.TextBox customButtonLabel;
-
-    #endregion
-    private System.Windows.Forms.TextBox textBoxLargeImage;
-    private System.Windows.Forms.Button buttonSaveClose;
-    private System.Windows.Forms.Label label1;
-    private System.Windows.Forms.Button buttonPlaceholders;
-    private System.Windows.Forms.TextBox textBoxState;
-    private System.Windows.Forms.TextBox textBoxDetails;
-    private System.Windows.Forms.Label label4;
-    private System.Windows.Forms.TextBox textBoxTrackCnt;
-    private System.Windows.Forms.Label label3;
-    private System.Windows.Forms.TextBox textBoxTrackNo;
-    private System.Windows.Forms.Label label2;
-    private System.Windows.Forms.TextBox textBoxSeparator;
-    private System.Windows.Forms.Label label5;
-    private System.Windows.Forms.Button buttonRestoreDefaults;
-    private System.Windows.Forms.CheckBox checkBoxPresenceUpdate;
-    private System.Windows.Forms.TextBox textBoxSmallImage;
-    private System.Windows.Forms.CheckBox checkBoxTextOnly;
-    private System.Windows.Forms.Panel panel2;
-    private System.Windows.Forms.Panel panel3;
-    private System.Windows.Forms.Panel panel4;
-    private System.Windows.Forms.Label labelDiscordAppId;
-    private System.Windows.Forms.TextBox textBoxDiscordAppId;
-    private System.Windows.Forms.CheckBox checkBoxArtworkUpload;
-    private System.Windows.Forms.CheckBox checkBoxShowTime;
-    private System.Windows.Forms.CheckBox checkBoxShowPlayState;
-    private System.Windows.Forms.CheckBox checkBoxShowOnlyNonPlayingState;
+        #endregion
+        private System.Windows.Forms.TextBox textBoxLargeImage;
+        private System.Windows.Forms.Button buttonSaveClose;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button buttonPlaceholders;
+        private System.Windows.Forms.TextBox textBoxState;
+        private System.Windows.Forms.TextBox textBoxDetails;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.TextBox textBoxTrackCnt;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.TextBox textBoxTrackNo;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.TextBox textBoxSeparator;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Button buttonRestoreDefaults;
+        private System.Windows.Forms.CheckBox checkBoxPresenceUpdate;
+        private System.Windows.Forms.TextBox textBoxSmallImage;
+        private System.Windows.Forms.CheckBox checkBoxTextOnly;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.Label labelDiscordAppId;
+        private System.Windows.Forms.TextBox textBoxDiscordAppId;
+        private System.Windows.Forms.CheckBox checkBoxArtworkUpload;
+        private System.Windows.Forms.CheckBox checkBoxShowTime;
+        private System.Windows.Forms.CheckBox checkBoxShowPlayState;
+        private System.Windows.Forms.CheckBox checkBoxShowOnlyNonPlayingState;
         private System.Windows.Forms.Label labelImgurClientId;
         private System.Windows.Forms.TextBox textBoxImgurClientId;
-    private System.Windows.Forms.TextBox customButtonUrl2;
-    private System.Windows.Forms.TextBox customButtonLabel2;
-    private System.Windows.Forms.CheckBox customButtonEnable2;
-    private System.Windows.Forms.CheckBox customButtonEnable;
-  }
+        private System.Windows.Forms.TextBox customButtonUrl2;
+        private System.Windows.Forms.TextBox customButtonLabel2;
+        private System.Windows.Forms.CheckBox customButtonEnable2;
+        private System.Windows.Forms.CheckBox customButtonEnable;
+    }
 }

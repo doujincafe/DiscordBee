@@ -98,6 +98,7 @@
     <Compile Include="DiscordTools\Assets\AssetManager.cs" />
     <Compile Include="DiscordTools\Assets\IAssetUploader.cs" />
     <Compile Include="DiscordTools\Assets\UploaderHealthInfo.cs" />
+    <Compile Include="DiscordTools\Assets\Uploader\AssetCacheStore.cs" />
     <Compile Include="DiscordTools\Assets\Uploader\CachingUploader.cs" />
     <Compile Include="DiscordTools\Assets\Uploader\DelegatingUploader.cs" />
     <Compile Include="DiscordTools\Assets\Uploader\ImgurUploader.cs" />
@@ -202,10 +203,14 @@
   <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <PropertyGroup>
-    <PostBuildEvent>@echo on 
+    <PostBuildEvent>@echo on
 powershell -NoProfile -Command "Start-Process cmd -ArgumentList('/C', 'mkdir \"$(TargetDir)DiscordBee\"')"
+
 powershell -NoProfile -Command "Start-Process cmd -ArgumentList('/C', 'move \"$(TargetDir)*.*\" \"$(TargetDir)DiscordBee\"')"
+
 powershell -NoProfile -Command "Start-Process cmd -ArgumentList('/C', 'move \"$(TargetDir)DiscordBee\mb*.*\" \"$(TargetDir)\"')"
+
+
 
 if $(ConfigurationName) == Debug powershell -NoProfile -Command "Start-Process cmd -ArgumentList('/C', 'xcopy \"$(TargetDir)*.*\" \"C:\MusicBee\Plugins\" /S /Y')" &amp;&amp; exit</PostBuildEvent>
   </PropertyGroup>
