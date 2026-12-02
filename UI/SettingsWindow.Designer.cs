@@ -46,8 +46,8 @@ namespace MusicBeePlugin.UI
             this.buttonSaveClose = new System.Windows.Forms.Button();
             this.buttonPlaceholders = new System.Windows.Forms.Button();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.labelImgurClientId = new System.Windows.Forms.Label();
-            this.textBoxImgurClientId = new System.Windows.Forms.TextBox();
+            this.labelFreeImageHostApiKey = new System.Windows.Forms.Label();
+            this.textBoxFreeImageHostApiKey = new System.Windows.Forms.TextBox();
             this.checkBoxShowOnlyNonPlayingState = new System.Windows.Forms.CheckBox();
             this.checkBoxShowPlayState = new System.Windows.Forms.CheckBox();
             this.checkBoxShowTime = new System.Windows.Forms.CheckBox();
@@ -477,8 +477,8 @@ namespace MusicBeePlugin.UI
             this.panel2.AutoSize = true;
             this.panel2.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.panel2.BackColor = System.Drawing.Color.Transparent;
-            this.panel2.Controls.Add(this.labelImgurClientId);
-            this.panel2.Controls.Add(this.textBoxImgurClientId);
+            this.panel2.Controls.Add(this.labelFreeImageHostApiKey);
+            this.panel2.Controls.Add(this.textBoxFreeImageHostApiKey);
             this.panel2.Controls.Add(this.checkBoxShowOnlyNonPlayingState);
             this.panel2.Controls.Add(this.checkBoxShowPlayState);
             this.panel2.Controls.Add(this.checkBoxShowTime);
@@ -496,38 +496,38 @@ namespace MusicBeePlugin.UI
             this.panel2.Size = new System.Drawing.Size(524, 174);
             this.panel2.TabIndex = 1;
             //
-            // labelImgurClientId
+            // labelFreeImageHostApiKey
             //
-            this.labelImgurClientId.AutoSize = true;
-            this.labelImgurClientId.Font = new System.Drawing.Font(
+            this.labelFreeImageHostApiKey.AutoSize = true;
+            this.labelFreeImageHostApiKey.Font = new System.Drawing.Font(
                 "Microsoft Sans Serif",
                 9F,
                 System.Drawing.FontStyle.Regular,
                 System.Drawing.GraphicsUnit.Point,
                 ((byte)(0))
             );
-            this.labelImgurClientId.ForeColor = System.Drawing.Color.Black;
-            this.labelImgurClientId.Location = new System.Drawing.Point(14, 65);
-            this.labelImgurClientId.Name = "labelImgurClientId";
-            this.labelImgurClientId.Size = new System.Drawing.Size(136, 15);
-            this.labelImgurClientId.TabIndex = 19;
-            this.labelImgurClientId.Text = "FreeImageHost API Key";
+            this.labelFreeImageHostApiKey.ForeColor = System.Drawing.Color.Black;
+            this.labelFreeImageHostApiKey.Location = new System.Drawing.Point(14, 65);
+            this.labelFreeImageHostApiKey.Name = "labelFreeImageHostApiKey";
+            this.labelFreeImageHostApiKey.Size = new System.Drawing.Size(136, 15);
+            this.labelFreeImageHostApiKey.TabIndex = 19;
+            this.labelFreeImageHostApiKey.Text = "FreeImageHost API Key";
             //
-            // textBoxImgurClientId
+            // textBoxFreeImageHostApiKey
             //
-            this.textBoxImgurClientId.Font = new System.Drawing.Font(
+            this.textBoxFreeImageHostApiKey.Font = new System.Drawing.Font(
                 "Arial",
                 11.25F,
                 System.Drawing.FontStyle.Regular,
                 System.Drawing.GraphicsUnit.Point,
                 ((byte)(0))
             );
-            this.textBoxImgurClientId.Location = new System.Drawing.Point(153, 61);
-            this.textBoxImgurClientId.Name = "textBoxImgurClientId";
-            this.textBoxImgurClientId.Size = new System.Drawing.Size(337, 25);
-            this.textBoxImgurClientId.TabIndex = 20;
-            this.textBoxImgurClientId.TextChanged += new System.EventHandler(
-                this.textBoxImgurClientId_TextChanged
+            this.textBoxFreeImageHostApiKey.Location = new System.Drawing.Point(153, 61);
+            this.textBoxFreeImageHostApiKey.Name = "textBoxFreeImageHostApiKey";
+            this.textBoxFreeImageHostApiKey.Size = new System.Drawing.Size(337, 25);
+            this.textBoxFreeImageHostApiKey.TabIndex = 20;
+            this.textBoxFreeImageHostApiKey.TextChanged += new System.EventHandler(
+                this.textBoxFreeImageHostApiKey_TextChanged
             );
             //
             // checkBoxShowOnlyNonPlayingState
@@ -905,8 +905,8 @@ namespace MusicBeePlugin.UI
         private System.Windows.Forms.CheckBox checkBoxShowTime;
         private System.Windows.Forms.CheckBox checkBoxShowPlayState;
         private System.Windows.Forms.CheckBox checkBoxShowOnlyNonPlayingState;
-        private System.Windows.Forms.Label labelImgurClientId;
-        private System.Windows.Forms.TextBox textBoxImgurClientId;
+        private System.Windows.Forms.Label labelFreeImageHostApiKey;
+        private System.Windows.Forms.TextBox textBoxFreeImageHostApiKey;
         private System.Windows.Forms.TextBox customButtonUrl2;
         private System.Windows.Forms.TextBox customButtonLabel2;
         private System.Windows.Forms.CheckBox customButtonEnable2;

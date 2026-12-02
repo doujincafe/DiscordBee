@@ -5,24 +5,24 @@ namespace MusicBeePlugin.DiscordTools.Assets.Uploader
     using System.Diagnostics;
     using System.Threading;
     using System.Threading.Tasks;
+    using MusicBeePlugin.FreeImageHost;
 
-    public class ImgurUploader : IAssetUploader
+    public class FreeImageHostUploader : IAssetUploader
     {
-        private readonly ImgurClient.ImgurClient _client;
+        private readonly FreeImageHostClient _client;
         private readonly AssetCacheStore _cache;
         private readonly SemaphoreSlim _semaphore = new SemaphoreSlim(1, 1);
         private int _disposed;
 
-        public ImgurUploader(string albumSavePath, string imgurClientId)
+        public FreeImageHostUploader(string cachePath, string apiKey)
         {
-            // Album save path cannot be null or empty
-            if (string.IsNullOrEmpty(albumSavePath))
+            if (string.IsNullOrEmpty(cachePath))
             {
-                throw new ArgumentNullException(nameof(albumSavePath));
+                throw new ArgumentNullException(nameof(cachePath));
             }
 
-            _cache = new AssetCacheStore(albumSavePath);
-            _client = new ImgurClient.ImgurClient(imgurClientId);
+            _cache = new AssetCacheStore(cachePath);
+            _client = new FreeImageHostClient(apiKey);
         }
 
         public Task<bool> DeleteAsset(AlbumCoverData assetData)

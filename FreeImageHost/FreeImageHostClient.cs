@@ -1,4 +1,4 @@
-namespace MusicBeePlugin.ImgurClient
+namespace MusicBeePlugin.FreeImageHost
 {
     using System;
     using System.Diagnostics;
@@ -7,24 +7,24 @@ namespace MusicBeePlugin.ImgurClient
     using RestSharp.Serializers.NewtonsoftJson;
     using Types;
 
-    public class ImgurClient : IDisposable
+    public class FreeImageHostClient : IDisposable
     {
-        public const string ImgurApiUrl = "https://freeimage.host/api/1/";
+        private const string ApiUrl = "https://freeimage.host/api/1/";
         private static readonly TimeSpan RateLimitCooldown = TimeSpan.FromSeconds(90);
 
         private readonly RestClient _client;
         private readonly string _clientKey;
         private int _disposed;
 
-        public ImgurClient(string clientId)
+        public FreeImageHostClient(string apiKey)
         {
-            var options = new RestClientOptions(ImgurApiUrl)
+            var options = new RestClientOptions(ApiUrl)
             {
                 ThrowOnAnyError = false,
                 FollowRedirects = true,
             };
 
-            _clientKey = clientId;
+            _clientKey = apiKey;
             _client = new RestClient(options, configureSerialization: s => s.UseNewtonsoftJson());
         }
 

@@ -30,8 +30,8 @@ namespace MusicBeePlugin
         private Settings _settings;
         private SettingsWindow _settingsWindow;
         private readonly Timer _updateTimer = new Timer(300);
-        private string _imgurAssetCachePath;
-        private string _imgurAlbum;
+        private string _artworkCachePath;
+        private string _freeImageHostCachePath;
 
         public Plugin()
         {
@@ -82,8 +82,8 @@ namespace MusicBeePlugin
             var workingDir = _mbApiInterface.Setting_GetPersistentStoragePath() + _about.Name;
             var settingsFilePath = $"{workingDir}\\{_about.Name}.settings";
             // Filenames are the on-disk artwork cache. Keep them stable across updates.
-            _imgurAssetCachePath = $"{workingDir}\\{_about.Name}-Imgur.cache";
-            _imgurAlbum = $"{workingDir}\\{_about.Name}-FreeImageHost.album";
+            _artworkCachePath = $"{workingDir}\\{_about.Name}-Imgur.cache";
+            _freeImageHostCachePath = $"{workingDir}\\{_about.Name}-FreeImageHost.album";
 
             _settings = Settings.GetInstance(settingsFilePath);
             _settings.SettingChanged += SettingChangedCallback;
@@ -91,8 +91,8 @@ namespace MusicBeePlugin
             _discordClient.ArtworkUploadEnabled = _settings.UploadArtwork;
             _discordClient.DiscordId = _settings.DiscordAppId;
             UpdateAssetManager(
-                _imgurAssetCachePath,
-                new ImgurUploader(_imgurAlbum, _settings.ImgurClientId)
+                _artworkCachePath,
+                new FreeImageHostUploader(_freeImageHostCachePath, _settings.FreeImageHostApiKey)
             );
             ToolStripMenuItem mainMenuItem = (ToolStripMenuItem)
                 _mbApiInterface.MB_AddMenuItem($"mnuTools/{_about.Name}", null, null);
@@ -148,11 +148,14 @@ namespace MusicBeePlugin
             {
                 _discordClient.ArtworkUploadEnabled = _settings.UploadArtwork;
             }
-            if (e.SettingProperty.Equals("ImgurClientId"))
+            if (e.SettingProperty.Equals("FreeImageHostApiKey"))
             {
                 UpdateAssetManager(
-                    _imgurAssetCachePath,
-                    new ImgurUploader(_imgurAlbum, _settings.ImgurClientId)
+                    _artworkCachePath,
+                    new FreeImageHostUploader(
+                        _freeImageHostCachePath,
+                        _settings.FreeImageHostApiKey
+                    )
                 );
             }
         }

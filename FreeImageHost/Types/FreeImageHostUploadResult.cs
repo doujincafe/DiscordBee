@@ -1,4 +1,4 @@
-namespace MusicBeePlugin.ImgurClient.Types;
+namespace MusicBeePlugin.FreeImageHost.Types;
 
 using System;
 using System.Globalization;

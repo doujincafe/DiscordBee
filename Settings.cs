@@ -31,7 +31,7 @@ namespace MusicBeePlugin
             { "ButtonUrl2", "https://www.last.fm/music/[Artist]/_/[TrackTitle]" },
             { "DiscordAppId", "409394531948298250" }, // prod
             //{"DiscordAppId", "408977077799354379"}, // dev
-            { "ImgurClientId", "6d207e02198a847aa98d0a2a901485a5" }, // Didn't rename because I'm lazy :)
+            { "FreeImageHostApiKey", "6d207e02198a847aa98d0a2a901485a5" },
         };
 
         public event EventHandler<SettingChangedEventArgs> SettingChanged;
@@ -120,20 +120,21 @@ namespace MusicBeePlugin
             }
         }
 
-        [DataMember]
-        private string _imgurClientId;
+        // Keep the serialized name so settings files saved before the rename still load.
+        [DataMember(Name = "_imgurClientId")]
+        private string _freeImageHostApiKey;
 
-        public string ImgurClientId
+        public string FreeImageHostApiKey
         {
-            get => _imgurClientId ?? defaults["ImgurClientId"];
+            get => _freeImageHostApiKey ?? defaults["FreeImageHostApiKey"];
             set
             {
-                if (value?.Equals(defaults["ImgurClientId"]) == true)
+                if (value?.Equals(defaults["FreeImageHostApiKey"]) == true)
                 {
-                    _imgurClientId = null;
+                    _freeImageHostApiKey = null;
                     return;
                 }
-                SetIfChanged("_imgurClientId", value);
+                SetIfChanged("_freeImageHostApiKey", value);
             }
         }
 

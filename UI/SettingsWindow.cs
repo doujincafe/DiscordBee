@@ -59,7 +59,7 @@ namespace MusicBeePlugin.UI
             textBoxSmallImage.Text = settings.SmallImageText;
             textBoxSeparator.Text = settings.Separator;
             textBoxDiscordAppId.Text = settings.DiscordAppId;
-            textBoxImgurClientId.Text = settings.ImgurClientId;
+            textBoxFreeImageHostApiKey.Text = settings.FreeImageHostApiKey;
             checkBoxPresenceUpdate.Checked = settings.UpdatePresenceWhenStopped;
             checkBoxShowTime.Checked = settings.ShowTime;
             checkBoxTextOnly.Checked = settings.TextOnly;
@@ -107,9 +107,11 @@ namespace MusicBeePlugin.UI
             _settings.DiscordAppId = string.IsNullOrWhiteSpace(textBoxDiscordAppId.Text)
                 ? null
                 : textBoxDiscordAppId.Text;
-            _settings.ImgurClientId = string.IsNullOrWhiteSpace(textBoxImgurClientId.Text)
+            _settings.FreeImageHostApiKey = string.IsNullOrWhiteSpace(
+                textBoxFreeImageHostApiKey.Text
+            )
                 ? null
-                : textBoxImgurClientId.Text;
+                : textBoxFreeImageHostApiKey.Text;
             _settings.UpdatePresenceWhenStopped = checkBoxPresenceUpdate.Checked;
             _settings.ShowTime = checkBoxShowTime.Checked;
             _settings.TextOnly = checkBoxTextOnly.Checked;
@@ -153,26 +155,26 @@ namespace MusicBeePlugin.UI
                 return false;
             }
 
-            bool validateImgurClientId()
+            bool validateFreeImageHostApiKey()
             {
                 var exp = new Regex(@"^[a-f0-9]{32}$", RegexOptions.IgnoreCase);
                 if (
-                    exp.IsMatch(textBoxImgurClientId.Text ?? "")
-                    && textBoxImgurClientId.Text.Length == 32
+                    exp.IsMatch(textBoxFreeImageHostApiKey.Text ?? "")
+                    && textBoxFreeImageHostApiKey.Text.Length == 32
                 )
                 {
-                    textBoxImgurClientId.BackColor = Color.White;
+                    textBoxFreeImageHostApiKey.BackColor = Color.White;
                     return true;
                 }
 
-                textBoxImgurClientId.BackColor = Color.Red;
+                textBoxFreeImageHostApiKey.BackColor = Color.Red;
                 return false;
             }
 
             if (
                 checkBoxArtworkUpload.Checked
-                && textBoxImgurClientId.Text.Length > 0
-                && !validateImgurClientId()
+                && textBoxFreeImageHostApiKey.Text.Length > 0
+                && !validateFreeImageHostApiKey()
             )
             {
                 return false;
@@ -222,7 +224,7 @@ namespace MusicBeePlugin.UI
         private void ResetErrorIndications()
         {
             textBoxDiscordAppId.BackColor = SystemColors.Window;
-            textBoxImgurClientId.BackColor = SystemColors.Window;
+            textBoxFreeImageHostApiKey.BackColor = SystemColors.Window;
             customButtonUrl.BackColor = Color.FromArgb(114, 137, 218);
         }
 
@@ -241,7 +243,7 @@ namespace MusicBeePlugin.UI
             ValidateInputs();
         }
 
-        private void textBoxImgurClientId_TextChanged(object sender, EventArgs e)
+        private void textBoxFreeImageHostApiKey_TextChanged(object sender, EventArgs e)
         {
             ValidateInputs();
         }
