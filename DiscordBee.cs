@@ -273,16 +273,14 @@ namespace MusicBeePlugin
                         : _mbApiInterface.Library_GetFileProperty(fileUrl, elem)
                 );
             }
-            ret.Add(
-                "Extension",
-                Path.GetExtension(
-                        string.IsNullOrWhiteSpace(fileUrl)
-                            ? _mbApiInterface.NowPlaying_GetFileUrl()
-                            : fileUrl
-                    )
-                    .TrimStart('.')
-                    .ToUpper()
+            // Nothing playing makes NowPlaying_GetFileUrl() null, and .NET Framework
+            // Path.GetExtension(null) returns null rather than throwing.
+            string extension = Path.GetExtension(
+                string.IsNullOrWhiteSpace(fileUrl)
+                    ? _mbApiInterface.NowPlaying_GetFileUrl()
+                    : fileUrl
             );
+            ret.Add("Extension", (extension ?? string.Empty).TrimStart('.').ToUpper());
             ret.Add("PlayState", _mbApiInterface.Player_GetPlayState().ToString());
             ret.Add(
                 "Volume",
