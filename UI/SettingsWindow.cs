@@ -17,6 +17,7 @@ namespace MusicBeePlugin.UI
             _parent = parent;
             _settings = settings;
             InitializeComponent();
+            PopulateActivityTypes();
             UpdateValues(_settings);
             Text += " (v" + parent.GetVersionString() + ")";
 
@@ -55,6 +56,8 @@ namespace MusicBeePlugin.UI
             textBoxTrackCnt.Text = settings.PresenceTrackCnt;
             textBoxDetails.Text = settings.PresenceDetails;
             textBoxState.Text = settings.PresenceState;
+            textBoxListening.Text = settings.ListeningText;
+            SelectActivity(settings.PresenceActivity);
             textBoxLargeImage.Text = settings.LargeImageText;
             textBoxSmallImage.Text = settings.SmallImageText;
             textBoxSeparator.Text = settings.Separator;
@@ -101,6 +104,8 @@ namespace MusicBeePlugin.UI
             _settings.PresenceTrackCnt = textBoxTrackCnt.Text;
             _settings.PresenceDetails = textBoxDetails.Text;
             _settings.PresenceState = textBoxState.Text;
+            _settings.ListeningText = textBoxListening.Text;
+            _settings.PresenceActivity = SelectedActivity();
             _settings.LargeImageText = textBoxLargeImage.Text;
             _settings.SmallImageText = textBoxSmallImage.Text;
             _settings.Separator = textBoxSeparator.Text;
@@ -246,6 +251,59 @@ namespace MusicBeePlugin.UI
         private void textBoxFreeImageHostApiKey_TextChanged(object sender, EventArgs e)
         {
             ValidateInputs();
+        }
+
+        private void PopulateActivityTypes()
+        {
+            ActivityTypeBox.DropDownStyle = ComboBoxStyle.DropDownList;
+            ActivityTypeBox.Items.Clear();
+            ActivityTypeBox.Items.Add(new ActivityChoice("Playing", Settings.ActivityPlaying));
+            ActivityTypeBox.Items.Add(new ActivityChoice("Listening", Settings.ActivityListening));
+            ActivityTypeBox.Items.Add(new ActivityChoice("Watching", Settings.ActivityWatching));
+            ActivityTypeBox.Items.Add(
+                new ActivityChoice("Competing", Settings.ActivityCompeting)
+            );
+        }
+
+        private void SelectActivity(int activity)
+        {
+            foreach (ActivityChoice choice in ActivityTypeBox.Items)
+            {
+                if (choice.Value == activity)
+                {
+                    ActivityTypeBox.SelectedItem = choice;
+                    return;
+                }
+            }
+
+            ActivityTypeBox.SelectedIndex = 1;
+        }
+
+        private int SelectedActivity()
+        {
+            if (ActivityTypeBox.SelectedItem is ActivityChoice choice)
+            {
+                return choice.Value;
+            }
+
+            return Settings.ActivityListening;
+        }
+
+        private sealed class ActivityChoice
+        {
+            public ActivityChoice(string label, int value)
+            {
+                Label = label;
+                Value = value;
+            }
+
+            public string Label { get; }
+            public int Value { get; }
+
+            public override string ToString()
+            {
+                return Label;
+            }
         }
     }
 }

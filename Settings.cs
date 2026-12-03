@@ -77,6 +77,42 @@ namespace MusicBeePlugin
         }
 
         [DataMember]
+        private string _listeningText;
+
+        // Empty means Discord keeps the application name on "Listening to".
+        public string ListeningText
+        {
+            get => _listeningText ?? "";
+            set => SetIfChanged("_listeningText", value ?? "");
+        }
+
+        // Values match DiscordRPC.ActivityType. RPC only accepts these four.
+        public const int ActivityPlaying = 0;
+        public const int ActivityListening = 2;
+        public const int ActivityWatching = 3;
+        public const int ActivityCompeting = 5;
+
+        [DataMember]
+        private int? _presenceActivity;
+
+        public int PresenceActivity
+        {
+            get =>
+                _presenceActivity is int value && IsPresenceActivity(value)
+                    ? value
+                    : ActivityListening;
+            set => SetIfChanged("_presenceActivity", value);
+        }
+
+        private static bool IsPresenceActivity(int value)
+        {
+            return value == ActivityPlaying
+                || value == ActivityListening
+                || value == ActivityWatching
+                || value == ActivityCompeting;
+        }
+
+        [DataMember]
         private string _presenceDetails;
 
         public string PresenceDetails
@@ -411,7 +447,7 @@ namespace MusicBeePlugin
                     continue;
                 }
 
-                if (fieldInfo.FieldType == typeof(bool?))
+                if (fieldInfo.FieldType == typeof(bool?) || fieldInfo.FieldType == typeof(int?))
                 {
                     fieldInfo.SetValue(this, null);
                 }

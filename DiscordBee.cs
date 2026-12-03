@@ -72,7 +72,7 @@ namespace MusicBeePlugin
             _about.TargetApplication = ""; // current only applies to artwork, lyrics or instant messenger name that appears in the provider drop down selector or target Instant Messenger
             _about.Type = PluginType.General;
             _about.VersionMajor = 3; // your plugin version
-            _about.VersionMinor = 2;
+            _about.VersionMinor = 3;
             _about.Revision = 0;
             _about.MinInterfaceVersion = MinInterfaceVersion;
             _about.MinApiRevision = MinApiRevision;
@@ -300,7 +300,7 @@ namespace MusicBeePlugin
             RichPresence _discordPresence = new RichPresence
             {
                 Assets = new Assets(),
-                Type = ActivityType.Listening,
+                Type = (ActivityType)_settings.PresenceActivity,
             };
 
             // Discord allows only strings with a min length of 2 or the update fails
@@ -458,6 +458,14 @@ namespace MusicBeePlugin
             _discordPresence.Details = padString(
                 _layoutHandler.Render(_settings.PresenceDetails, metaDataDict, _settings.Separator)
             );
+
+            string listeningText = padString(
+                _layoutHandler.Render(_settings.ListeningText, metaDataDict, _settings.Separator)
+            );
+            if (!string.IsNullOrWhiteSpace(listeningText))
+            {
+                _discordPresence.Name = listeningText;
+            }
 
             var trackcnt = _layoutHandler.Render(
                 _settings.PresenceTrackCnt,
